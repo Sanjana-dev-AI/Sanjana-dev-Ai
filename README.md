@@ -26,10 +26,33 @@
 
   <table>
     <tr>
-      <td align="center" width="55%">
-        <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="500" alt="Laptop Coding">
+      <td align="center" width="4%" bgcolor="#6A00FF">
+        <br><br><br><br><br><br><br><br><br><br>
+        <b>🟣</b><br><br>
+        <b>🔵</b><br><br>
+        <b>🟢</b><br><br>
+        <b>🟡</b><br><br>
+        <b>🟠</b><br><br>
+        <b>🔴</b>
+        <br><br><br><br><br><br><br><br>
       </td>
-      <td align="left" width="45%">
+      <td align="center" width="52%">
+        <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="430" alt="Laptop Coding">
+
+        <br>
+
+        <b>CORE DEVELOPMENT</b>
+
+        ```text
+        Java       ████████████████████ 95%
+        DSA        ██████████████████░░ 88%
+        React      ████████████████░░░░ 82%
+        Python     ██████████████████░░ 86%
+        AI / ML    ███████████████░░░░░ 78%
+        Git        ███████████████████░░ 92%
+        ```
+      </td>
+      <td align="left" width="40%">
 
 ### `> whoami`
 
@@ -39,8 +62,28 @@ Developer  |  Builder  |  Learner
 Java  |  DSA  |  Full-Stack  |  AI
 ```
 
-⚡ **Focused. Fearless. Future-ready.**
+### `> status`
 
+```text
+[●] Coding       ACTIVE
+[●] Learning     ACTIVE
+[●] Building     ACTIVE
+[●] Problem Solving  ACTIVE
+```
+
+⚡ **Focused. Fearless. Future-ready.**  
+🚀 **Turning ideas into real systems**
+
+      </td>
+      <td align="center" width="4%" bgcolor="#FF2E63">
+        <br><br><br><br><br><br><br><br><br><br>
+        <b>🔴</b><br><br>
+        <b>🟠</b><br><br>
+        <b>🟡</b><br><br>
+        <b>🟢</b><br><br>
+        <b>🔵</b><br><br>
+        <b>🟣</b>
+        <br><br><br><br><br><br><br><br>
       </td>
     </tr>
   </table>
@@ -119,6 +162,14 @@ Java  |  DSA  |  Full-Stack  |  AI
 <img src="https://capsule-render.vercel.app/api?type=rect&height=5&section=header&color=0:7B2CBF,20:00B4D8,40:2EC4B6,60:FFE66D,80:FF9F1C,100:FF2E63" width="100%" alt="Rainbow separator">
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Telescope.png" width="28"> Current Focus
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/BUILDING-Real%20World%20Systems-6A00FF?style=for-the-badge&labelColor=181717">
+<img src="https://img.shields.io/badge/LEARNING-Data%20Structures%20%26%20Algorithms-0096FF?style=for-the-badge&labelColor=181717">
+<img src="https://img.shields.io/badge/EXPLORING-Artificial%20Intelligence-FF4ECD?style=for-the-badge&labelColor=181717">
+
+</div>
 
 ```javascript
 const sanjana = {
