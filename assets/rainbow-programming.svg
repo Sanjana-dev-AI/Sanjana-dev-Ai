@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff2e63"/>
+      <stop offset=".16" stop-color="#ff9f1c"/>
+      <stop offset=".32" stop-color="#ffe66d"/>
+      <stop offset=".48" stop-color="#2ec4b6"/>
+      <stop offset=".64" stop-color="#00b4d8"/>
+      <stop offset=".80" stop-color="#6a00ff"/>
+      <stop offset="1" stop-color="#ff4ecd"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="1184" height="404" rx="24" fill="#0d1117" stroke="url(#rainbow)" stroke-width="14"/>
+  <text x="600" y="62" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="38" font-weight="800" text-anchor="middle">JAVA / PROGRAMMING CONCEPTS</text>
+  <g fill="#d9e6ef" font-family="JetBrains Mono, monospace" font-size="23">
+    <text x="86" y="125">⭐ STAR PATTERNS</text>
+    <text x="86" y="175">🔀 IF / ELSE / SWITCH</text>
+    <text x="86" y="225">🔁 FOR / WHILE / DO-WHILE</text>
+    <text x="86" y="275">📚 ARRAYS &amp; MATRICES</text>
+    <text x="86" y="325">🔄 RECURSION</text>
+  </g>
+  <g fill="#d9e6ef" font-family="JetBrains Mono, monospace" font-size="23">
+    <text x="615" y="125">🧩 POLYMORPHISM</text>
+    <text x="615" y="175">🏗 INHERITANCE &amp; OOP</text>
+    <text x="615" y="225">📦 COLLECTIONS</text>
+    <text x="615" y="275">🧠 DSA</text>
+    <text x="615" y="325">🌳 TREES &amp; GRAPHS</text>
+  </g>
+  <rect x="86" y="360" width="1028" height="18" rx="9" fill="url(#rainbow)"/>
+</svg>

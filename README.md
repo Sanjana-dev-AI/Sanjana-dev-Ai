@@ -1,9 +1,7 @@
 <!-- Hero -->
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=10&section=header&color=0:FF2E63,20:FF9F1C,40:FFE66D,60:2EC4B6,80:00B4D8,100:7B2CBF" width="100%" alt="Rainbow top border">
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&text=Sanjana&fontSize=82&fontAlignY=36&desc=Java%20Developer%20%E2%80%A2%20Full-Stack%20Engineer%20%E2%80%A2%20Problem%20Solver&descAlignY=58&color=0:6A00FF,25:0096FF,50:00F5D4,75:FF4ECD,100:FF2E63&fontColor=ffffff&descSize=20&animation=twinkling" alt="Sanjana Premium Rainbow Banner" width="100%">
+  <img src="./assets/rainbow-frame.svg" width="100%" alt="Sanjana Rainbow Profile Banner">
 
   <a href="https://github.com/Sanjana-dev-AI">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=900&color=4FC3F7&center=true&vCenter=true&width=800&lines=Java+Developer;Full-Stack+Engineer;DSA+%26+Problem+Solving;AI%2FML+Explorer;Building+Scalable+Digital+Solutions" alt="Typing introduction">
@@ -45,32 +43,11 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=12&section=header&color=0:FF2E63,10:FF9F1C,20:FFE66D,30:2EC4B6,40:00B4D8,50:6A00FF,60:FF4ECD,70:FF2E63,80:FFE66D,90:00B4D8,100:7B2CBF" width="100%" alt="Programming rainbow code strip">
-
 ## Java / Programming Concepts
 
 <div align="center">
 
-```java
-// A single-line rainbow powered by programming concepts
-for (Concept concept : Concept.values()) {
-    if (concept.isInteresting()) {
-        while (concept.needPractice()) {
-            sanjana.solve(concept);
-            sanjana.build(concept);
-        }
-    }
-}
-```
-
-![Stars](https://img.shields.io/badge/⭐_PATTERN-STAR%20PROGRAMS-FF4ECD?style=for-the-badge&labelColor=181717)
-![Loops](https://img.shields.io/badge/🔁_LOOPS-for%20%7C%20while%20%7C%20do--while-0096FF?style=for-the-badge&labelColor=181717)
-![Conditions](https://img.shields.io/badge/🔀_CONDITIONS-if%20%7C%20switch-FF9F1C?style=for-the-badge&labelColor=181717)
-![Arrays](https://img.shields.io/badge/📚_ARRAYS-One%20%26%20Two%20Dimensional-2EC4B6?style=for-the-badge&labelColor=181717)
-![OOP](https://img.shields.io/badge/🧩_OOP-Polymorphism%20%7C%20Inheritance-7B2CBF?style=for-the-badge&labelColor=181717)
-![Recursion](https://img.shields.io/badge/🔄_RECURSION-Call%20Stack%20Logic-FF2E63?style=for-the-badge&labelColor=181717)
-![Collections](https://img.shields.io/badge/📦_COLLECTIONS-List%20%7C%20Map%20%7C%20Set-FFE66D?style=for-the-badge&labelColor=181717)
-![DSA](https://img.shields.io/badge/🧠_DSA-Sorting%20%7C%20Trees%20%7C%20Graphs-00B4D8?style=for-the-badge&labelColor=181717)
+<img src="./assets/rainbow-programming.svg" width="100%" alt="Rainbow Java Programming Concepts">
 
 </div>
 
