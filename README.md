@@ -1,21 +1,46 @@
 <!-- Hero -->
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Sanjana&fontSize=72&fontAlignY=38&desc=Java%20Developer%20%E2%80%A2%20Full-Stack%20Engineer%20%E2%80%A2%20Problem%20Solver&descAlignY=58&color=0:0f2027,50:203a43,100:2c5364&fontColor=ffffff&descSize=20&animation=twinkling" alt="Sanjana Profile Banner" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&text=Sanjana&fontSize=82&fontAlignY=36&desc=Java%20Developer%20%E2%80%A2%20Full-Stack%20Engineer%20%E2%80%A2%20Problem%20Solver&descAlignY=58&color=0:6A00FF,25:0096FF,50:00F5D4,75:FF4ECD,100:FF2E63&fontColor=ffffff&descSize=20&animation=twinkling" alt="Sanjana Premium Rainbow Banner" width="100%">
 
-  <a href="https://github.com/annu0088">
+  <a href="https://github.com/Sanjana-dev-AI">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=900&color=4FC3F7&center=true&vCenter=true&width=800&lines=Java+Developer;Full-Stack+Engineer;DSA+%26+Problem+Solving;AI%2FML+Explorer;Building+Scalable+Digital+Solutions" alt="Typing introduction">
   </a>
 
-  <img src="https://komarev.com/ghpvc/?username=annu0088&label=PROFILE+VIEWS&color=4FC3F7&style=flat-square" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=Sanjana-dev-AI&label=PROFILE+VIEWS&color=FF4ECD&style=for-the-badge" alt="Profile views">
   &nbsp;
-  <a href="https://github.com/annu0088?tab=followers">
-    <img src="https://img.shields.io/github/followers/annu0088?label=FOLLOWERS&style=flat-square&color=38bdf8&logo=github" alt="Followers">
+  <a href="https://github.com/Sanjana-dev-AI?tab=followers">
+    <img src="https://img.shields.io/github/followers/Sanjana-dev-AI?label=FOLLOWERS&style=flat-square&color=38bdf8&logo=github" alt="Followers">
   </a>
 
 </div>
 
 <br>
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="55%">
+        <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="500" alt="Laptop Coding">
+      </td>
+      <td align="left" width="45%">
+
+### `> whoami`
+
+```text
+Sanjana
+Developer  |  Builder  |  Learner
+Java  |  DSA  |  Full-Stack  |  AI
+```
+
+⚡ **Focused. Fearless. Future-ready.**
+
+      </td>
+    </tr>
+  </table>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&section=header&color=0:6A00FF,25:0096FF,50:00F5D4,75:FF4ECD,100:FF2E63" width="100%" alt="Rainbow divider">
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Woman%20Technologist.png" width="28"> About Me
 
@@ -64,11 +89,11 @@
 
 | Project | Description | Technology |
 |:--|:--|:--|
-| [Java Coding Practice](https://github.com/annu0088/javaCoding) | Java programs and DSA practice organized by topic | Java |
-| [AstroNav AI](https://github.com/annu0088) | AI-based space navigation and optimal path exploration | AI, Reinforcement Learning |
-| [WonderTrust](https://github.com/annu0088) | Travel platform for discovering useful places | Web Development |
-| [QR Restaurant Scanner](https://github.com/annu0088) | Digital menu, ordering, tracking, and owner dashboard | JavaScript, React |
-| [Loan Prediction App](https://github.com/annu0088) | Machine learning application for loan approval prediction | Python, ML |
+| [Java Coding Practice](https://github.com/Sanjana-dev-AI/javaCoding) | Java programs and DSA practice organized by topic | Java |
+| [AstroNav AI](https://github.com/Sanjana-dev-AI/AstroNavAI) | AI-based space navigation and optimal path exploration | AI, Reinforcement Learning |
+| [DSA Questions](https://github.com/Sanjana-dev-AI/DSA_Most_important_question) | Most important DSA questions and solutions | Java, DSA |
+| [FIY Game](https://github.com/Sanjana-dev-AI/FIY_Game) | Interactive game project | JavaScript |
+| [Credit Wise Loan](https://github.com/Sanjana-dev-AI/Credit_Wise_Loan_System) | Loan prediction and credit analysis system | Python, ML |
 
 ---
 
@@ -76,12 +101,12 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=annu0088&show_icons=true&theme=transparent&hide_border=true&title_color=4FC3F7&icon_color=4FC3F7&text_color=C9D1D9&ring_color=4FC3F7" alt="GitHub statistics">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=annu0088&layout=compact&theme=transparent&hide_border=true&title_color=4FC3F7&text_color=C9D1D9" alt="Top languages">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sanjana-dev-AI&show_icons=true&theme=transparent&hide_border=true&title_color=4FC3F7&icon_color=4FC3F7&text_color=C9D1D9&ring_color=4FC3F7" alt="GitHub statistics">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjana-dev-AI&layout=compact&theme=transparent&hide_border=true&title_color=4FC3F7&text_color=C9D1D9" alt="Top languages">
 
 <br>
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=annu0088&theme=transparent&hide_border=true&ring=4FC3F7&fire=4FC3F7&currStreakLabel=4FC3F7&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak">
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Sanjana-dev-AI&theme=transparent&hide_border=true&ring=4FC3F7&fire=4FC3F7&currStreakLabel=4FC3F7&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak">
 
 </div>
 
@@ -104,7 +129,7 @@ const sanjana = {
 
 ### Let's Build Something Great
 
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/annu0088)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sanjana-dev-AI)
 [![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanjana081220@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0f2027,50:203a43,100:2c5364" width="100%" alt="Footer">
