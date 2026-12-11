@@ -1,6 +1,10 @@
 <!-- Hero -->
 <div align="center">
 
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=10&section=header&color=0:FF2E63,20:FF9F1C,40:FFE66D,60:2EC4B6,80:00B4D8,100:7B2CBF" width="100%" alt="Rainbow top border">
+
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=10&section=header&color=0:7B2CBF,20:00B4D8,40:2EC4B6,60:FFE66D,80:FF9F1C,100:FF2E63" width="100%" alt="Rainbow side accent">
+
   <img src="https://capsule-render.vercel.app/api?type=waving&height=230&text=Sanjana&fontSize=82&fontAlignY=36&desc=Java%20Developer%20%E2%80%A2%20Full-Stack%20Engineer%20%E2%80%A2%20Problem%20Solver&descAlignY=58&color=0:6A00FF,25:0096FF,50:00F5D4,75:FF4ECD,100:FF2E63&fontColor=ffffff&descSize=20&animation=twinkling" alt="Sanjana Premium Rainbow Banner" width="100%">
 
   <a href="https://github.com/Sanjana-dev-AI">
@@ -18,6 +22,8 @@
 <br>
 
 <div align="center">
+  <sub>🔴 🟠 🟡 🟢 🔵 🟣 &nbsp; <b>R A I N B O W  F R A M E</b> &nbsp; 🟣 🔵 🟢 🟡 🟠 🔴</sub>
+
   <table>
     <tr>
       <td align="center" width="55%">
@@ -56,7 +62,7 @@ Java  |  DSA  |  Full-Stack  |  AI
 - Exploring **Artificial Intelligence, Machine Learning, and Agentic AI**
 - Goal: ship projects that solve real-world problems
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=5&section=header&color=0:FF2E63,20:FF9F1C,40:FFE66D,60:2EC4B6,80:00B4D8,100:7B2CBF" width="100%" alt="Rainbow separator">
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="28"> Tech Stack
 
@@ -83,7 +89,7 @@ Java  |  DSA  |  Full-Stack  |  AI
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=5&section=header&color=0:7B2CBF,20:00B4D8,40:2EC4B6,60:FFE66D,80:FF9F1C,100:FF2E63" width="100%" alt="Rainbow separator">
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="28"> Featured Projects
 
@@ -95,7 +101,7 @@ Java  |  DSA  |  Full-Stack  |  AI
 | [FIY Game](https://github.com/Sanjana-dev-AI/FIY_Game) | Interactive game project | JavaScript |
 | [Credit Wise Loan](https://github.com/Sanjana-dev-AI/Credit_Wise_Loan_System) | Loan prediction and credit analysis system | Python, ML |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=5&section=header&color=0:FF2E63,20:FF9F1C,40:FFE66D,60:2EC4B6,80:00B4D8,100:7B2CBF" width="100%" alt="Rainbow separator">
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="28"> GitHub Analytics
 
@@ -110,7 +116,7 @@ Java  |  DSA  |  Full-Stack  |  AI
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=5&section=header&color=0:7B2CBF,20:00B4D8,40:2EC4B6,60:FFE66D,80:FF9F1C,100:FF2E63" width="100%" alt="Rainbow separator">
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Telescope.png" width="28"> Current Focus
 
@@ -127,10 +133,14 @@ const sanjana = {
 
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=8&section=header&color=0:FF2E63,20:FF9F1C,40:FFE66D,60:2EC4B6,80:00B4D8,100:7B2CBF" width="100%" alt="Rainbow divider">
+
 ### Let's Build Something Great
 
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sanjana-dev-AI)
 [![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanjana081220@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=8&section=header&color=0:7B2CBF,20:00B4D8,40:2EC4B6,60:FFE66D,80:FF9F1C,100:FF2E63" width="100%" alt="Rainbow footer border">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0f2027,50:203a43,100:2c5364" width="100%" alt="Footer">
 
