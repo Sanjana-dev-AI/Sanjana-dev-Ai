@@ -3,8 +3,6 @@
 
   <img src="https://capsule-render.vercel.app/api?type=rect&height=10&section=header&color=0:FF2E63,20:FF9F1C,40:FFE66D,60:2EC4B6,80:00B4D8,100:7B2CBF" width="100%" alt="Rainbow top border">
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=10&section=header&color=0:7B2CBF,20:00B4D8,40:2EC4B6,60:FFE66D,80:FF9F1C,100:FF2E63" width="100%" alt="Rainbow side accent">
-
   <img src="https://capsule-render.vercel.app/api?type=waving&height=230&text=Sanjana&fontSize=82&fontAlignY=36&desc=Java%20Developer%20%E2%80%A2%20Full-Stack%20Engineer%20%E2%80%A2%20Problem%20Solver&descAlignY=58&color=0:6A00FF,25:0096FF,50:00F5D4,75:FF4ECD,100:FF2E63&fontColor=ffffff&descSize=20&animation=twinkling" alt="Sanjana Premium Rainbow Banner" width="100%">
 
   <a href="https://github.com/Sanjana-dev-AI">
@@ -22,71 +20,29 @@
 <br>
 
 <div align="center">
-  <sub>🔴 🟠 🟡 🟢 🔵 🟣 &nbsp; <b>R A I N B O W  F R A M E</b> &nbsp; 🟣 🔵 🟢 🟡 🟠 🔴</sub>
 
-  <table>
-    <tr>
-      <td align="center" width="4%" bgcolor="#6A00FF">
-        <br><br><br><br><br><br><br><br><br><br>
-        <b>🟣</b><br><br>
-        <b>🔵</b><br><br>
-        <b>🟢</b><br><br>
-        <b>🟡</b><br><br>
-        <b>🟠</b><br><br>
-        <b>🔴</b>
-        <br><br><br><br><br><br><br><br>
-      </td>
-      <td align="center" width="52%">
-        <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="430" alt="Laptop Coding">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=8&section=header&color=0:FF2E63,20:FF9F1C,40:FFE66D,60:2EC4B6,80:00B4D8,100:7B2CBF" width="100%" alt="Rainbow frame">
 
-        <br>
+<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="520" alt="Laptop coding animation">
 
-        <b>CORE DEVELOPMENT</b>
+<br>
 
-        ```text
-        Java       ████████████████████ 95%
-        DSA        ██████████████████░░ 88%
-        React      ████████████████░░░░ 82%
-        Python     ██████████████████░░ 86%
-        AI / ML    ███████████████░░░░░ 78%
-        Git        ███████████████████░░ 92%
-        ```
-      </td>
-      <td align="left" width="40%">
+<img src="https://img.shields.io/badge/☕_JAVA-95%25-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
+<img src="https://img.shields.io/badge/🧠_DSA-88%25-0096FF?style=for-the-badge">
+<img src="https://img.shields.io/badge/⚛_REACT-82%25-61DAFB?style=for-the-badge&logo=react&logoColor=0B1F33">
 
-### `> whoami`
+<br>
 
-```text
-Sanjana
-Developer  |  Builder  |  Learner
-Java  |  DSA  |  Full-Stack  |  AI
-```
+<img src="https://img.shields.io/badge/🐍_PYTHON-86%25-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/🤖_AI%2FML-78%25-FF4ECD?style=for-the-badge">
+<img src="https://img.shields.io/badge/🔧_GIT-92%25-F05032?style=for-the-badge&logo=git&logoColor=white">
 
-### `> status`
+<br><br>
 
-```text
-[●] Coding       ACTIVE
-[●] Learning     ACTIVE
-[●] Building     ACTIVE
-[●] Problem Solving  ACTIVE
-```
+<b>⚡ FOCUSED &nbsp; • &nbsp; FEARLESS &nbsp; • &nbsp; FUTURE-READY 🚀</b>
 
-⚡ **Focused. Fearless. Future-ready.**  
-🚀 **Turning ideas into real systems**
+<img src="https://capsule-render.vercel.app/api?type=rect&height=8&section=header&color=0:7B2CBF,20:00B4D8,40:2EC4B6,60:FFE66D,80:FF9F1C,100:FF2E63" width="100%" alt="Rainbow frame">
 
-      </td>
-      <td align="center" width="4%" bgcolor="#FF2E63">
-        <br><br><br><br><br><br><br><br><br><br>
-        <b>🔴</b><br><br>
-        <b>🟠</b><br><br>
-        <b>🟡</b><br><br>
-        <b>🟢</b><br><br>
-        <b>🔵</b><br><br>
-        <b>🟣</b>
-        <br><br><br><br><br><br><br><br>
-      </td>
-    </tr>
-  </table>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=4&section=header&color=0:6A00FF,25:0096FF,50:00F5D4,75:FF4ECD,100:FF2E63" width="100%" alt="Rainbow divider">
