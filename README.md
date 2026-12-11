@@ -45,6 +45,35 @@
 
 </div>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=12&section=header&color=0:FF2E63,10:FF9F1C,20:FFE66D,30:2EC4B6,40:00B4D8,50:6A00FF,60:FF4ECD,70:FF2E63,80:FFE66D,90:00B4D8,100:7B2CBF" width="100%" alt="Programming rainbow code strip">
+
+## Java / Programming Concepts
+
+<div align="center">
+
+```java
+// A single-line rainbow powered by programming concepts
+for (Concept concept : Concept.values()) {
+    if (concept.isInteresting()) {
+        while (concept.needPractice()) {
+            sanjana.solve(concept);
+            sanjana.build(concept);
+        }
+    }
+}
+```
+
+![Stars](https://img.shields.io/badge/⭐_PATTERN-STAR%20PROGRAMS-FF4ECD?style=for-the-badge&labelColor=181717)
+![Loops](https://img.shields.io/badge/🔁_LOOPS-for%20%7C%20while%20%7C%20do--while-0096FF?style=for-the-badge&labelColor=181717)
+![Conditions](https://img.shields.io/badge/🔀_CONDITIONS-if%20%7C%20switch-FF9F1C?style=for-the-badge&labelColor=181717)
+![Arrays](https://img.shields.io/badge/📚_ARRAYS-One%20%26%20Two%20Dimensional-2EC4B6?style=for-the-badge&labelColor=181717)
+![OOP](https://img.shields.io/badge/🧩_OOP-Polymorphism%20%7C%20Inheritance-7B2CBF?style=for-the-badge&labelColor=181717)
+![Recursion](https://img.shields.io/badge/🔄_RECURSION-Call%20Stack%20Logic-FF2E63?style=for-the-badge&labelColor=181717)
+![Collections](https://img.shields.io/badge/📦_COLLECTIONS-List%20%7C%20Map%20%7C%20Set-FFE66D?style=for-the-badge&labelColor=181717)
+![DSA](https://img.shields.io/badge/🧠_DSA-Sorting%20%7C%20Trees%20%7C%20Graphs-00B4D8?style=for-the-badge&labelColor=181717)
+
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&height=4&section=header&color=0:6A00FF,25:0096FF,50:00F5D4,75:FF4ECD,100:FF2E63" width="100%" alt="Rainbow divider">
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Woman%20Technologist.png" width="28"> About Me
